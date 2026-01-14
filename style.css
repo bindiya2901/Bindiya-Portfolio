@@ -1,0 +1,293 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+/* BODY */
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:#fff;
+min-height:100vh;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00f2fe;
+}
+
+/* HOME SECTION */
+.home-hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+padding:80px 10%;
+min-height:80vh;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:3.2rem;
+color:#00f2fe;
+}
+
+.designation{
+margin:10px 0 20px;
+font-weight:400;
+opacity:0.9;
+}
+
+.about-text{
+max-width:600px;
+line-height:1.7;
+}
+
+/* IMAGE RIGHT */
+.hero-image{
+flex:0.8;
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:220px;
+height:300px;
+object-fit:cover;
+border-radius:50% / 40%;   /* oval shape */
+border:4px solid #00f2fe;
+box-shadow:0 0 25px rgba(0,242,254,0.6);
+}
+
+.glass{
+background:rgba(255,255,255,0.15);   /* stronger visibility */
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:40px;
+margin:0 auto;
+width:100%;
+max-width:900px;
+border:1px solid rgba(255,255,255,0.25); /* outline */
+}
+
+
+.projects{
+display:flex;
+flex-direction:column;
+gap:70px;              /* more separation */
+padding:100px 10%;
+min-height:100vh;
+}
+
+.card{
+position:relative;
+opacity:1 !important;
+z-index:2;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 35px #00f2fe;
+}
+
+.card .btn{
+margin-top:15px;
+display:inline-block;
+}
+
+.card .btn:hover{
+box-shadow:0 0 20px #00f2fe;
+}
+
+.card p{
+line-height:1.7;
+opacity:0.95;
+}
+
+/* BUTTON */
+.btn{
+padding:12px 25px;
+background:#00f2fe;
+color:#000;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* CONTACT */
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+.socials{
+margin-top:30px;
+display:flex;
+gap:20px;
+}
+
+.socials a{
+color:#00f2fe;
+text-decoration:none;
+font-weight:600;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.home-hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+.about-text{
+margin:auto;
+}
+.hero-image img{
+width:200px;
+height:260px;
+}
+}
+
+/* PROJECT OVERLAP DEPTH */
+.projects{
+position:relative;
+}
+
+.projects .card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+position:relative;
+}
+
+.projects{
+position:relative;
+}
+
+.projects .card{
+position:relative;
+z-index:1;
+}
+
+/* ===== RESUME PAGE ENHANCED DESIGN ===== */
+
+.resume-card{
+max-width:750px;
+margin:100px auto;
+padding:50px;
+}
+
+/* Individual text boxes */
+.resume-section{
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.15);
+border-radius:16px;
+padding:25px;
+margin-bottom:25px;
+}
+
+/* Headings */
+.resume-card h1{
+font-size:2.8rem;
+margin-bottom:30px;
+text-align:center;
+}
+
+.resume-section h2{
+color:#00f2fe;
+margin-bottom:12px;
+}
+
+/* Text */
+.resume-section p{
+line-height:1.7;
+opacity:0.95;
+}
+
+.resume-section ul{
+margin-left:20px;
+}
+
+.resume-section li{
+margin-bottom:8px;
+}
+
+/* Button spacing */
+.resume-btn{
+display:block;
+width:max-content;
+margin:40px auto 0;
+}
+
+/* ===== BIODATA PAGE ENHANCED DESIGN ===== */
+
+.biodata-card{
+max-width:750px;
+margin:100px auto;
+padding:50px;
+}
+
+/* Individual biodata boxes */
+.biodata-section{
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.15);
+border-radius:16px;
+padding:25px;
+margin-bottom:25px;
+}
+
+/* Biodata heading */
+.biodata-card h1{
+font-size:2.8rem;
+margin-bottom:30px;
+text-align:center;
+}
+
+/* Text */
+.biodata-section p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.biodata-section ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+.biodata-section li{
+margin-bottom:8px;
+}
